@@ -37,6 +37,34 @@ Engineering world, handles large amounts of data safely.
 
 ## Installation
 
+### 🚀 Deploy to Railway (Recommended for Cloud Hosting)
+
+Want to run n8n in the cloud with persistent storage? We've made it easy to deploy on Railway with Neon DB!
+
+**⚡ [QUICK START GUIDE - Deploy in 15 minutes!](QUICK_START.md)**
+
+**Complete Documentation:**
+- 📖 [Complete Railway Deployment Guide](RAILWAY_SETUP.md)
+- ⚡ [Neon DB Quick Reference](NEON_QUICK_REFERENCE.md)
+- ✅ [Deployment Checklist](DEPLOYMENT_CHECKLIST.md)
+
+**Three Simple Steps:**
+1. Set up a [Neon DB](https://neon.tech) database (free tier available)
+2. Deploy to [Railway](https://railway.app) from your GitHub repo
+3. Configure environment variables with your Neon connection details
+
+**Benefits:**
+- ✅ Always accessible from anywhere
+- ✅ Persistent data storage with Neon DB
+- ✅ Automatic HTTPS and SSL
+- ✅ No local Docker required
+- ✅ Free tier available (both Railway & Neon)
+- ✅ Easy scaling and monitoring
+
+---
+
+### 💻 Local Installation with Docker Compose
+
 ### Cloning the Repository
 
 ```bash

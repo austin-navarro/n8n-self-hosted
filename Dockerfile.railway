@@ -1,0 +1,21 @@
+# Railway Dockerfile for n8n with Neon DB
+FROM n8nio/n8n:latest
+
+# Set working directory
+WORKDIR /home/node
+
+# Copy demo data (workflows and credentials)
+COPY n8n/demo-data /demo-data
+
+# Expose n8n port
+EXPOSE 5678
+
+# Railway will set PORT environment variable, but n8n uses 5678 by default
+ENV N8N_PORT=5678
+
+# Set database type to PostgreSQL
+ENV DB_TYPE=postgresdb
+
+# Start n8n
+CMD ["n8n", "start"]
+

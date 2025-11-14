@@ -1,0 +1,40 @@
+# Railway ignore file - exclude unnecessary files from deployment
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation (keep RAILWAY_SETUP.md and NEON_QUICK_REFERENCE.md for reference)
+*.md
+!RAILWAY_SETUP.md
+!NEON_QUICK_REFERENCE.md
+
+# Local environment
+.env
+.env.local
+
+# Docker local volumes (not needed on Railway)
+shared/
+
+# Assets (keep n8n/demo-data, exclude everything else)
+assets/
+
+# Local Docker Compose (not used on Railway)
+docker-compose.yml
+
+# Contributing and license
+CONTRIBUTING.md
+LICENSE
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
